@@ -1,0 +1,150 @@
+
+
+body {
+  background-color: #efefef;
+  font-size: 14px;
+  font-family: Calibri, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+header, main, footer {
+  max-width: 1000px;     
+  margin-left: auto;      
+  margin-right: auto;     
+  display: block;         
+}
+
+
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background-color: #efefef;
+  z-index: 1000;
+  border-bottom: 1px solid #ccc;
+  text-align: center; 
+    
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  padding: 5px;
+  display: inline-block;
+  margin-top: 10px;
+  margin-left: 10px;
+  
+}
+
+.desno {
+  float: right;
+  margin-top: 0;
+  margin-right: 20px; 
+}
+
+
+h1 {
+font-size: 60px;          
+  font-family: 'Indie Flower', cursive;
+  letter-spacing: 5px;     
+  line-height: 1.2;        
+  text-shadow: -2px 2px 2px #000;
+  margin: 20px 0;          
+  word-spacing: 10px;     
+}
+
+h2 {
+  font-size: 1.5em;
+  text-align: center;
+}
+
+p {
+  text-align: justify;
+  text-indent: 0.4cm;
+}
+
+header {
+  margin-top: 60px; 
+  text-align: center;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+footer {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+}
+
+.centriranje {
+  border-radius: 20px;
+}
+
+figure.float-lijevo {
+  width: 40%;
+  float: left;
+  margin: 10px;
+}
+
+figure.float-lijevo img {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border: 1px solid green;
+  text-align: center;
+  border-collapse: separate;
+  margin: 20px auto;
+}
+
+td {
+  border: 1px dotted #ffd700;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+table img {
+  width: 50%;
+}
+
+iframe {
+  display: block;
+  margin: 20px auto;
+}
+
+.social {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  display: inline-block;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 300px; 
+  max-width: 90%;
+  padding: 5px;
+}
+
+button {
+  background-color: #333;
+  color: white;
+  border: 2px solid #000;
+  padding: 8px 15px;
+}
